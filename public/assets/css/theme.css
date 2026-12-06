@@ -1,0 +1,235 @@
+:root {
+    --site-navy: #0f172a;
+    --site-navy-soft: #1e293b;
+    --site-surface: #f8fafc;
+    --site-slate: #64748b;
+    --site-on-dark: #f8fafc;
+    --site-on-dark-muted: #cbd5e1;
+    --site-on-dark-accent: #7dd3fc;
+    --site-border: #e2e8f0;
+    --site-blue: #0284c7;
+    --site-blue-deep: #0369a1;
+    --site-blue-tint: #e0f2fe;
+}
+
+.site-shell {
+    background-color: var(--site-surface);
+    color: var(--site-navy-soft);
+    --bs-primary: var(--site-blue-deep);
+    --bs-primary-rgb: 3, 105, 161;
+}
+
+.site-shell .content-wrapper,
+.site-shell .auth,
+.site-shell .footer {
+    background-color: var(--site-surface);
+}
+
+.site-shell .sidebar,
+.site-shell .navbar .navbar-menu-wrapper,
+.site-shell .navbar .navbar-brand-wrapper {
+    background-color: var(--site-navy);
+}
+
+.site-shell .navbar :is(.navbar-brand, .navbar-toggler),
+.site-shell .navbar .navbar-menu-wrapper .navbar-nav .nav-item.nav-profile :is(.nav-link, .nav-profile-name),
+.site-shell .sidebar .nav .nav-item .nav-link,
+.site-shell .sidebar .sidebar-profile-name {
+    color: var(--site-on-dark);
+}
+
+.site-shell .navbar .navbar-menu-wrapper .navbar-toggler .mdi-menu {
+    color: var(--site-on-dark);
+}
+
+.site-landing .landing-menu-toggle {
+    color: var(--site-navy);
+}
+
+.site-landing .landing-menu-toggle:hover {
+    color: var(--site-blue-deep);
+}
+
+.site-shell .sidebar .nav .nav-item .nav-link .menu-icon,
+.site-shell .sidebar .sidebar-profile-email,
+.site-shell .navbar .navbar-menu-wrapper .navbar-nav .nav-item.nav-search .input-group .form-control::placeholder {
+    color: var(--site-on-dark-muted);
+}
+
+.site-shell .navbar .nav-settings .nav-link .text-primary {
+    color: var(--site-on-dark-accent) !important;
+}
+
+.site-shell .navbar .navbar-menu-wrapper .navbar-nav .nav-item.nav-search .input-group :is(.form-control, .input-group-text) {
+    background-color: var(--site-navy-soft);
+    border-color: #475569;
+    color: var(--site-on-dark);
+}
+
+.site-shell .navbar .navbar-menu-wrapper .navbar-nav .nav-item.nav-search .input-group .form-control::placeholder {
+    opacity: 1;
+}
+
+.site-shell :is(.navbar, .sidebar) :is(a, button):focus-visible {
+    outline: 2px solid var(--site-on-dark-accent);
+    outline-offset: 2px;
+}
+
+.site-shell .sidebar .nav .nav-item .nav-link:hover,
+.site-shell .sidebar .nav .nav-item .nav-link.active {
+    background-color: var(--site-navy-soft);
+    color: var(--site-surface);
+}
+
+.site-shell .sidebar .nav .nav-item .nav-link.active {
+    border-left-color: var(--site-blue);
+}
+
+.site-shell .card,
+.site-shell .modal-content {
+    border: 1px solid var(--site-border);
+    border-radius: 0.875rem;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.site-shell .card:not([class*="bg-"]),
+.site-shell .modal-content {
+    background-color: #fff;
+}
+
+.site-shell .dashboard-metric.bg-success {
+    background-color: #166534 !important;
+}
+
+.site-shell .dashboard-metric.bg-info {
+    background-color: var(--site-blue-tint) !important;
+}
+
+.site-shell .card-header,
+.site-shell .footer {
+    border-color: var(--site-border);
+}
+
+.site-shell .card:not([class*="bg-"]) .card-title,
+.site-shell .modal-title,
+.site-shell .auth h4 {
+    color: var(--site-navy);
+}
+
+.site-shell .text-muted {
+    color: var(--site-slate) !important;
+}
+
+.site-shell .text-primary {
+    color: var(--site-blue-deep) !important;
+}
+
+.site-shell .btn-primary {
+    color: #fff;
+    background-color: var(--site-blue-deep);
+    border-color: var(--site-blue-deep);
+}
+
+.site-shell .btn-primary:hover,
+.site-shell .btn-primary:active {
+    background-color: var(--site-navy-soft);
+    border-color: var(--site-navy-soft);
+}
+
+.site-shell .btn-outline-primary {
+    color: var(--site-blue-deep);
+    border-color: var(--site-blue-deep);
+}
+
+.site-shell .btn-outline-primary:hover,
+.site-shell .btn-outline-primary:active {
+    color: #fff;
+    background-color: var(--site-blue-deep);
+    border-color: var(--site-blue-deep);
+}
+
+.site-shell .nav-tabs .nav-link.active,
+.site-shell .auth .brand-logo a,
+.site-shell .btn-link {
+    color: var(--site-blue-deep);
+}
+
+.site-shell .table-primary {
+    --bs-table-bg: var(--site-blue-tint);
+    --bs-table-color: var(--site-navy);
+    background-color: var(--site-blue-tint);
+    color: var(--site-navy);
+}
+
+.site-shell .form-control:focus,
+.site-shell .form-select:focus {
+    border-color: var(--site-blue);
+    box-shadow: 0 0 0 0.2rem rgba(2, 132, 199, 0.16);
+}
+
+.site-shell :where(a, button):focus-visible,
+.site-landing :where(a, button):focus-visible {
+    outline: 2px solid var(--site-blue);
+    outline-offset: 3px;
+}
+
+.site-shell .receipt-container {
+    border-color: var(--site-border);
+}
+
+.site-shell .receipt-header {
+    color: var(--site-navy);
+}
+
+.site-shell .wallet-summary {
+    border-left: 4px solid var(--site-blue);
+}
+
+.wallet-summary-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    background-color: var(--site-blue-tint);
+    color: var(--site-blue-deep);
+}
+
+.wallet-summary-amount {
+    color: var(--site-navy);
+    font-size: clamp(1.4rem, 2.4vw, 2rem);
+    font-variant-numeric: tabular-nums;
+    font-weight: 650;
+    line-height: 1.25;
+}
+
+.site-shell .auth .login-half-bg,
+.site-shell .auth .register-half-bg {
+    background-color: var(--site-navy-soft);
+    background-blend-mode: luminosity;
+}
+
+.site-brand-image,
+.site-shell .navbar .navbar-brand img.site-brand-image {
+    width: auto;
+    height: auto;
+    max-width: min(11rem, 35vw);
+    max-height: 2.5rem;
+    object-fit: contain;
+}
+
+.site-shell .navbar .navbar-brand img.site-brand-image-mini {
+    max-width: 4rem;
+}
+
+.site-shell .auth .brand-logo img.site-brand-image-auth,
+.site-logo-preview {
+    width: auto;
+    height: auto;
+    max-width: min(14rem, 100%);
+    max-height: 4rem;
+    object-fit: contain;
+}
+
+.wallet-funding-notice {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
